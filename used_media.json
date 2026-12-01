@@ -988,7 +988,11 @@
     "pexels:40261183",
     "https://www.facebook.com/movieclips/videos/star-wars-starfighter-teaser-trailer/1119408520723712",
     "pexels:35150246",
-    "pexels:37652488"
+    "pexels:37652488",
+    "https://www.facebook.com/QuickSilverMCU/videos/x-men-last-stand-magneto-rerouted-the-golden-gate-bridge/575837802991437",
+    "https://www.facebook.com/shiva.kumar.514689/videos/x-men-the-last-stand/1854717129280602",
+    "pexels:19192719",
+    "https://www.facebook.com/bohotharrd/videos/x-men-the-last-stand-final-scene-after-credits-2006/27520159777685214"
   ],
   "images": [
     "https://gamesbeat.com/wp-content/uploads/2026/08/Hitman-768x432.jpg",
@@ -1132,7 +1136,9 @@
     "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/03/doctor-doom-magneto.jpg",
     "https://www.starwarsnewsnet.com/wp-content/uploads/2026/11/Star-Wars_-Starfighter-_-Teaser-Trailer-_7.png",
     "https://lumiere-a.akamaihd.net/v1/images/star-wars-starfighter-teaser-poster_f06641f2.jpeg",
-    "https://lumiere-a.akamaihd.net/v1/images/star-wars-starfighter-logo-400_8079f3ca.png"
+    "https://lumiere-a.akamaihd.net/v1/images/star-wars-starfighter-logo-400_8079f3ca.png",
+    "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/02/jean-grey-the-last-stand.jpg",
+    "pexels-image:34657189"
   ],
   "video_hashes": [],
   "image_hashes": [],
@@ -1965,7 +1971,11 @@
     "f1488c0f0b9391cf,2e5e96cd4e070c0c,ffef8f4f4d5ddd8c,1143c68eae32560d",
     "0000002030210101,00000000085b4080,000000080c460480,0000000000044000",
     "72f8f4f0f0f0f0f0,73fcf4e0f0f0f0e0,73f8f4f0f0f0f0f0,73fcf470f0f5f0e8",
-    "96bbdbd68d34b425,b6acfb366e49e0e0,166167cea41e1ec6,0a2e714dca4c4f9b"
+    "96bbdbd68d34b425,b6acfb366e49e0e0,166167cea41e1ec6,0a2e714dca4c4f9b",
+    "36e32b36e64ebb5b,dbcbcb9b9b91331e,c000707806002018,8cccccccbe381947",
+    "2000b1f8e4550000,a000993767490000,2000f17252690000,1140332363350000",
+    "c4e4e2e2e2ca0440,e0e0f0e5e7c33160,0000000000000000,0000000000000000",
+    "4989b90909090c0c,483232323333b109,0c51c41d74b4010d,809edad23361c393"
   ],
   "image_perceptual_hashes": [
     "99b36b293cc1a73a",
@@ -2035,9 +2045,11 @@
     "cefc6c701817132b",
     "f00c26600a23551c",
     "b43c1cb1dc964bab",
-    "3225ca6865a54268"
+    "3225ca6865a54268",
+    "8f93b13070b8c860",
+    "c2e9e91a425a7b39"
   ],
   "images_hashes": [
-    "16e31c2bf536dd4dc28a41e04c2a626d8c7aef7d6b7985ee911d45939d455ad2"
+    "fc6483afaccebedc1eea409da17fd71cd2984130ac31e2a7d3402931108630f7"
   ]
 }
