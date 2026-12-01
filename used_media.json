@@ -981,7 +981,14 @@
     "pexels:39625195",
     "pexels:8087014",
     "https://www.instagram.com/reel/DeIUnLmNCGy",
-    "https://www.facebook.com/WorldRobotBoxingGame/videos/two-legends-clash-in-the-ultimate-fight-for-glory-the-ring-is-waiting-the-robots/1267424281949322"
+    "https://www.facebook.com/WorldRobotBoxingGame/videos/two-legends-clash-in-the-ultimate-fight-for-glory-the-ring-is-waiting-the-robots/1267424281949322",
+    "https://www.facebook.com/rottentomatoes/videos/star-wars-starfighter-teaser-trailer/4402261366741340",
+    "pexels:18067914",
+    "pexels:31004692",
+    "pexels:40261183",
+    "https://www.facebook.com/movieclips/videos/star-wars-starfighter-teaser-trailer/1119408520723712",
+    "pexels:35150246",
+    "pexels:37652488"
   ],
   "images": [
     "https://gamesbeat.com/wp-content/uploads/2026/08/Hitman-768x432.jpg",
@@ -1122,7 +1129,10 @@
     "https://www.rollingstone.co.uk/wp-content/uploads/sites/2/2021/12/robert-pattinson-the-batman.jpg",
     "https://www.siliconera.com/wp-content/uploads/2023/03/my-hero-academia-season-7-adds-star-and-stripe.jpeg",
     "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-in-avengers-doomsday.jpg",
-    "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/03/doctor-doom-magneto.jpg"
+    "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/03/doctor-doom-magneto.jpg",
+    "https://www.starwarsnewsnet.com/wp-content/uploads/2026/11/Star-Wars_-Starfighter-_-Teaser-Trailer-_7.png",
+    "https://lumiere-a.akamaihd.net/v1/images/star-wars-starfighter-teaser-poster_f06641f2.jpeg",
+    "https://lumiere-a.akamaihd.net/v1/images/star-wars-starfighter-logo-400_8079f3ca.png"
   ],
   "video_hashes": [],
   "image_hashes": [],
@@ -1949,7 +1959,13 @@
     "c0c0c0f0c0c0c0c0,c1c1c1f1c1c1c1c0,c0c0c0e0c0c0c0c0,c0d0e0e0c0c0c0c0",
     "c824e1acb41ac8c8,9866e1ac343088c9,9864e5d154d47028,30c0e694944ed4d1",
     "838b4c6cecc4c28f,d1d8cc8c8c4e4e26,c8c97eb33377f6b4,d2db99e5edd3f3f7",
-    "828080d14b6930b1,53a7db6340e43752,f317d0b06aea5539,fcacbf93338dd054"
+    "828080d14b6930b1,53a7db6340e43752,f317d0b06aea5539,fcacbf93338dd054",
+    "64f4f8e9c9c480a0,541a2e262423b22d,6634363229040201,3b7971515cde9e74",
+    "0100080800010000,0000000000000000,0000000000008600,000000602000004c",
+    "f1488c0f0b9391cf,2e5e96cd4e070c0c,ffef8f4f4d5ddd8c,1143c68eae32560d",
+    "0000002030210101,00000000085b4080,000000080c460480,0000000000044000",
+    "72f8f4f0f0f0f0f0,73fcf4e0f0f0f0e0,73f8f4f0f0f0f0f0,73fcf470f0f5f0e8",
+    "96bbdbd68d34b425,b6acfb366e49e0e0,166167cea41e1ec6,0a2e714dca4c4f9b"
   ],
   "image_perceptual_hashes": [
     "99b36b293cc1a73a",
@@ -2016,9 +2032,12 @@
     "37727999b9737464",
     "9fb3793978f89f55",
     "c1893777aeb7e9f0",
-    "cefc6c701817132b"
+    "cefc6c701817132b",
+    "f00c26600a23551c",
+    "b43c1cb1dc964bab",
+    "3225ca6865a54268"
   ],
-  "videos_hashes": [
-    "2e87309bd55015d4940d37da3176b8e430d42cc8197efb0d8b549cf6aeaadcd4"
+  "images_hashes": [
+    "16e31c2bf536dd4dc28a41e04c2a626d8c7aef7d6b7985ee911d45939d455ad2"
   ]
 }
