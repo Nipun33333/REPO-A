@@ -1074,7 +1074,16 @@
     "https://www.facebook.com/Reuters/videos/marvel-stars-assemble-in-london-for-avengers-doomsday-fan-event/1700416214856542",
     "https://www.facebook.com/marvelstudios/posts/lighting-up-london-the-cast-and-filmmakers-of-avengers-doomsday-attend-the-uk-fa/1706080570878869",
     "https://www.facebook.com/EntertainmentTonight/videos/chris-evans-and-chris-hemsworth-pose-together-at-avengers-doomsday-seoul-press-c/1632422021430145",
-    "https://www.facebook.com/mtvuk/videos/chris-hemsworth-bringing-out-the-korean-finger-heart-right-away-at-the-avengers/1558614076316040"
+    "https://www.facebook.com/mtvuk/videos/chris-hemsworth-bringing-out-the-korean-finger-heart-right-away-at-the-avengers/1558614076316040",
+    "https://www.facebook.com/rottentomatoes/videos/sonic-the-hedgehog-4-trailer/1165766765998062",
+    "https://www.facebook.com/BenSchwartzPage/videos/sonic-the-hedgehog-4-trailer-ahhhhhhhh-posting-it-horizontal-so-you-can-see-it-i/1558096083043060",
+    "https://screenrant.com/sonic-the-hedgehog-4-piko-piko-hammer-upgrade",
+    "pexels:12117972",
+    "https://www.facebook.com/movietavern/videos/sonic-the-hedgehog-4-official-trailer/1696776018609440",
+    "https://www.rottentomatoes.com/m/sonic_the_hedgehog_4/videos",
+    "pexels:35635789",
+    "pexels:9666934",
+    "pexels:7985888"
   ],
   "images": [
     "https://gamesbeat.com/wp-content/uploads/2026/08/Hitman-768x432.jpg",
@@ -1230,7 +1239,9 @@
     "https://static0.srcdn.com/wordpress/wp-content/uploads/2022/01/Falcon-and-the-Winter-Soldier-happy-Bucky-Barnes-Sebastian-Stan.jpg",
     "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/chris-evans-captain-america-in-avengers-endgame-ready-for-battle-with-mjolnir-and-his-shield.jpg",
     "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/06/MCU-10-Best-Steve-Rogers-And-Bucky-Barnes-Scenes-1.jpg",
-    "https://static0.srcdn.com/wordpress/wp-content/uploads/2023/05/pokemon-s-nurse-joy-with-ash-and-liko.jpg"
+    "https://static0.srcdn.com/wordpress/wp-content/uploads/2023/05/pokemon-s-nurse-joy-with-ash-and-liko.jpg",
+    "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/07/amy-rose-standing-with-her-hammer-own-her-shoulder-in-sonic-3.jpg",
+    "https://preview.redd.it/metal-sonic-movie-amy-render-v0-fxjsw6y8y8dg1.png"
   ],
   "video_hashes": [],
   "image_hashes": [],
@@ -2149,7 +2160,16 @@
     "9eb4353c3814165b,98989230e0702232,05039383818ec880,a020c2e0e4b40108",
     "059afe1eb7b6fe69,8c9ef8b6a6b3fbcb,009c3865e7df5249,eae8c8f8e7677ef8",
     "36701393974ecbcb,ced4413333535353,6b93a93918989c98,a5b331337c0c0503",
-    "6f5a52113931e6e6,9b93c41839316736,dcede9b56c4cdbcb,9ccdebb464cddc9c"
+    "6f5a52113931e6e6,9b93c41839316736,dcede9b56c4cdbcb,9ccdebb464cddc9c",
+    "00a06242d2da9880,2878f4b4f6fcdc52,3936666e6cb7e6a5,18c0d45272421208",
+    "89d2d2333236e64a,57aba9c8e871c922,0c8f86078f868692,10cbcfcfcb482008",
+    "6dcd9f1b41c89293,271616162626642d,312620207072e030,633b9997616a8b8e",
+    "0080681028280000,0008c80020200000,000cc80000000000,0008c01030000000",
+    "00606242d0dad840,2878f4b4f6fcdc52,3d36666e6db7e5a5,18c0d45272421208",
+    "00606242d0d89800,1878b4b4f6bcd846,3936666e6db7eea4,18c0d45262423208",
+    "f0f0f0f0f8e0e0c0,e0f0f0f0f0f0c060,e0e0e8f0f0e0c0e0,e0e0e0e0e0f0e0c0",
+    "0000000000000000,0000000000000000,3a68000368000000,0000000000000000",
+    "0000000000000000,200cd2e869bd7f03,7008626168b9bf47,0000206020000000"
   ],
   "image_perceptual_hashes": [
     "99b36b293cc1a73a",
@@ -2231,9 +2251,11 @@
     "242829a30306f9d3",
     "3c1f1969b3a09187",
     "e8d9d111f0f0e66d",
-    "1cf3c044b0c19898"
+    "1cf3c044b0c19898",
+    "c1b938a8a847636d",
+    "2738183431504c8c"
   ],
-  "videos_hashes": [
-    "a4883a24e46d24fa1ed2e82e9a8b583d8ec633874c9eeee1ac8d664e34c6b383"
+  "images_hashes": [
+    "fc97fde595c7020ef4364688fcfa41cff5acdd9b34d8addcf4b01cfa949f74c0"
   ]
 }
